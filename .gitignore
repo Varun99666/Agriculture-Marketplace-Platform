@@ -1,0 +1,9 @@
+apache-maven*/
+maven.zip
+target/
+node_modules/
+dist/
+*.log
+*.mv.db
+.env
+.cache/
