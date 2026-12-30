@@ -1,0 +1,5 @@
+.angular/
+out-tsc/
+*.tsbuildinfo
+.env
+*.mv.db
